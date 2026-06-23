@@ -1,0 +1,36 @@
+# SPDX-FileCopyrightText: : 2017-2020 The PyPSA-Eur Authors
+#
+# SPDX-License-Identifier: CC0-1.0
+
+version: 0.4.0
+tutorial: false
+
+logging:
+  level: INFO
+  format: '%(levelname)s:%(name)s:%(message)s'
+
+summary_dir: results
+
+scenario:
+  simpl: ['']
+  ll: ['copt','v1.25']
+  clusters: [37]
+  opts: [Co2L-3H]
+  regions: [s-5,s-10] #,s-20,w-5,w-10,w-20]
+
+
+renewable_zones:
+  granularity: 2
+  save_fig: True
+  seed: 0
+  mainland_only: False
+  nb_iterations: 10
+  loc_weight: 1
+  parallel: True
+  save_all_clusterings: True
+
+renewable:
+  solar:
+    cutout: "../PyPSA_fork/pypsa-eur/cutouts/europe-2013-sarah"
+  onwind:
+    cutout: "../PyPSA_fork/pypsa-eur/cutouts/europe-2013-era5"

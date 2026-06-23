@@ -1,0 +1,4 @@
+scp -r Documents/Renewable_clustering/scripts/ vsc34888@hpc:/data/leuven/348/vsc34888/Renewable_clustering/
+
+scp -r vsc34888@hpc:/data/leuven/348/vsc34888/Renewable_clustering/results Documents/Renewable_clustering/
+ 

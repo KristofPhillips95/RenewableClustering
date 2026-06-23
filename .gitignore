@@ -1,0 +1,26 @@
+# Large data / binaries
+*.nc
+resources/
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Snakemake
+.snakemake/
+
+# Logs / cluster job output
+logs/
+*.log
+*.e[0-9]*
+*.o[0-9]*
+
+# Env / IDE
+.venv/
+venv/
+.env
+.idea/
+.vscode/
